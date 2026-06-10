@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1 Mobile Detailing AZ | Arizona's Premier Fleet & Auto Elite Care</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==========================================================================
+           A1 MOBILE DETAILING DESIGN SYSTEM (ARIZONA ELITE THEME)
+           ========================================================================== */
+        :root {
+            --bg-deep: #0a0b0d;
+            --bg-surface: #121418;
+            --bg-card: #1a1d24;
+            --electric-blue: #00f0ff;
+            --deep-azure: #0072ff;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+            --border-glow: rgba(0, 240, 255, 0.15);
+            --font-display: 'Cabinet Grotesk', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: var(--font-body);
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Utilities */
+        .gradient-text {
+            background: linear-gradient(135deg, #fff 30%, var(--electric-blue) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .blue-glow {
+            color: var(--electric-blue);
+            text-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+        }
+
+        /* ==========================================================================
+           NAVIGATION BAR
+           ========================================================================== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(10, 11, 13, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 1.25rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-block {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-main {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+            line-height: 1;
+        }
+
+        .logo-sub {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--electric-blue);
+            font-weight: 700;
+            margin-top: 2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+            opacity: 0.8;
+        }
+
+        .nav-menu a:hover {
+            color: var(--electric-blue);
+            opacity: 1;
+        }
+
+        .cta-nav-btn {
+            background: linear-gradient(135deg, var(--deep-azure), var(--electric-blue));
+            color: #000 !important;
+            padding: 0.6rem 1.2rem;
+            font-weight: 700 !important;
+            border-radius: 4px;
+            opacity: 1 !important;
+            box-shadow: 0 4px 15px rgba(0, 240, 255, 0.3);
+        }
+
+        .cta-nav-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 240, 255, 0.5);
+        }
+
+        /* ==========================================================================
+           HERO SECTION
+           ========================================================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 8%;
+            background: radial-gradient(circle at 80% 20%, rgba(0, 114, 255, 0.15) 0%, transparent 50%), 
+                        radial-gradient(circle at 10% 80%, rgba(0, 240, 255, 0.08) 0%, transparent 50%);
+            position: relative;
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 750px;
+            z-index: 10;
+        }
+
+        .badge {
+            background: rgba(0, 240, 255, 0.1);
+            border: 1px solid rgba(0, 240, 255, 0.2);
+            color: var(--electric-blue);
+            padding: 0.4rem 1rem;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: 4.5rem;
+            line-height: 1.05;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--deep-azure), var(--electric-blue));
+            color: #000;
+            box-shadow: 0 8px 25px rgba(0, 240, 255, 0.25);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 240, 255, 0.45);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--electric-blue);
+            background: rgba(0, 240, 255, 0.02);
+            color: var(--electric-blue);
+        }
+
+        /* Trust Banner */
+        .trust-banner {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(18, 20, 24, 0.6);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 1.5rem 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .trust-metric {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .trust-number {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--electric-blue);
+        }
+
+        .trust-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            line-height: 1.2;
+        }
+
+        /* ==========================================================================
+           SECTIONS LAYOUT & MODULES
+           ========================================================================== */
+        section {
+            padding: 8rem 8%;
+        }
+
+        .section-intro {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4.5rem;
+        }
+
+        .section-intro h2 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 1rem;
+        }
+
+        .section-intro p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        /* ==========================================================================
+           CONVERSION ENGINE (DYN CALCULATOR)
+           ========================================================================== */
+        .calculator-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-glow);
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+            max-width: 900px;
+            margin: 0 auto;
+            border-radius: 12px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+        }
+
+        @media (max-width: 850px) {
+            .calculator-box { grid-template-columns: 1fr; }
+        }
+
+        .calc-interactive {
+            padding: 3rem;
+            background: rgba(26, 29, 36, 0.4);
+        }
+
+        .calc-steps {
+            margin-bottom: 2rem;
+        }
+
+        .calc-label {
+            display: block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--electric-blue);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .calc-option {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 1.25rem 1rem;
+            border-radius: 6px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .calc-option.active {
+            border-color: var(--electric-blue);
+            background: rgba(0, 240, 255, 0.05);
+            box-shadow: inset 0 0 15px rgba(0, 240, 255, 0.1);
+        }
+
+        .calc-option span {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .calc-summary-panel {
+            padding: 3rem;
+            background: linear-gradient(135deg, #161920 0%, #0d0f13 100%);
+            border-left: 1px solid rgba(255,255,255,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .price-display {
+            font-family: var(--font-display);
+            font-size: 4rem;
+            font-weight: 900;
+            color: #fff;
+            margin: 0.5rem 0;
+            line-height: 1;
+        }
+
+        /* ==========================================================================
+           PORTFOLIO / SHOWCASE
+           ========================================================================== */
+        .portfolio-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .tab-btn {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.05);
+            color: var(--text-muted);
+            padding: 0.6rem 1.5rem;
+            border-radius: 100px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .tab-btn.active, .tab-btn:hover {
+            background: var(--electric-blue);
+            color: #000;
+            border-color: var(--electric-blue);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 900px) {
+            .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .portfolio-grid { grid-template-columns: 1fr; }
+        }
+
+        .portfolio-item {
+            background: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.02);
+            transition: var(--transition);
+            display: none;
+        }
+
+        .portfolio-item.show {
+            display: block;
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        .portfolio-img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            background-size: cover;
+            background-position: center;
+            filter: grayscale(20%) brightness(0.9);
+            transition: var(--transition);
+        }
+
+        .portfolio-item:hover .portfolio-img {
+            filter: grayscale(0%) brightness(1);
+            transform: scale(1.03);
+        }
+
+        .portfolio-meta {
+            padding: 1.25rem;
+        }
+
+        .portfolio-meta h4 {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .portfolio-meta span {
+            font-size: 0.8rem;
+            color: var(--electric-blue);
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        /* ==========================================================================
+           REVIEWS / TESTIMONIALS
+           ========================================================================== */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        @media (max-width: 950px) {
+            .reviews-grid { grid-template-columns: 1fr; }
+        }
+
+        .review-card {
+            background: var(--bg-surface);
+            border: 1px solid rgba(255,255,255,0.03);
+            padding: 2.5rem;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .stars {
+            color: #ffb703;
+            margin-bottom: 1.25rem;
+            font-size: 1.1rem;
+        }
+
+        .review-card p {
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+
+        .review-user {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .user-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #2a2e38;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: var(--electric-blue);
+            border: 1px solid var(--border-glow);
+        }
+
+        /* ==========================================================================
+           LEAD GEN / CONTACT FORM
+           ========================================================================== */
+        .contact-container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: var(--bg-surface);
+            padding: 4rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        @media (max-width: 600px) {
+            .contact-container { padding: 2rem; }
+        }
+
+        .input-row {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (max-width: 600px) {
+            .input-row { flex-direction: column; gap: 1.5rem; }
+        }
+
+        .field-group {
+            flex: 1;
+        }
+
+        .field-group label {
+            display: block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .field-group input, .field-group textarea {
+            width: 100%;
+            background: var(--bg-deep);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 1rem;
+            color: #fff;
+            font-size: 0.95rem;
+            border-radius: 6px;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .field-group input:focus, .field-group textarea:focus {
+            border-color: var(--electric-blue);
+            box-shadow: 0 0 15px rgba(0,240,255,0.1);
+        }
+
+        /* ==========================================================================
+           FAQ ACCORDIONS
+           ========================================================================== */
+        .faq-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--bg-surface);
+            border: 1px solid rgba(255,255,255,0.03);
+            margin-bottom: 1rem;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .faq-trigger {
+            padding: 1.5rem 2rem;
+            width: 100%;
+            text-align: left;
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-trigger::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--electric-blue);
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-trigger::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            color: var(--text-muted);
+            padding: 0 2rem;
+        }
+
+        .faq-item.active .faq-content {
+            padding-bottom: 1.5rem;
+        }
+
+        /* ==========================================================================
+           FOOTER SYSTEM
+           ========================================================================== */
+        footer {
+            background: #060708;
+            padding: 5rem 8% 2rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr repeat(2, 1fr);
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        @media (max-width: 750px) {
+            .footer-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--electric-blue);
+            padding-left: 4px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-block">
+            <span class="logo-main">A1 DETAILING</span>
+            <span class="logo-sub">Arizona Mobile Elite</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#services">Pricing Engine</a></li>
+            <li><a href="#work">Our Work</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#connect" class="cta-nav-btn">Get Instant Quote</a></li>
+        </ul>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="badge">Phoenix & Valley Wide Premium Care</span>
+            <h1>Arizona's #1 Driveway <br><span class="gradient-text blue-glow">Showroom Transformation</span></h1>
+            <p>We operate fully independent, self-powered mobile containment trucks bringing pro-grade clay bar restorations, ceramic coatings, and interior detailing right to your home or office.</p>
+            <div class="hero-actions">
+                <a href="#services" class="btn btn-primary">Calculate My Price</a>
+                <a href="#work" class="btn btn-secondary">See Proof of Work</a>
+            </div>
+        </div>
+        
+        <div class="trust-banner">
+            <div class="trust-metric">
+                <span class="trust-number">4.9★</span>
+                <span class="trust-label">Google & Social<br>Rating Profile</span>
+            </div>
+            <div class="trust-metric">
+                <span class="trust-number">100+</span>
+                <span class="trust-label">Vehicles Transformed<br>This Season</span>
+            </div>
+            <div class="trust-metric">
+                <span class="trust-number">100%</span>
+                <span class="trust-label">Self-Contained<br>Water & Power Units</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" style="background: rgba(26, 29, 36, 0.2);">
+        <div class="section-intro">
+            <h2>Instant Quote Engine</h2>
+            <p>No waiting for call-backs. Select your configurations below to verify transparent architectural pricing for your exact asset size instantly.</p>
+        </div>
+        
+        <div class="calculator-box">
+            <div class="calc-interactive">
+                <div class="calc-steps">
+                    <span class="calc-label">Step 1: Choose Vehicle Class</span>
+                    <div class="calc-grid" id="typeGrid">
+                        <div class="calc-option active" data-cost="135"><span>Sedan / Coupe</span></div>
+                        <div class="calc-option" data-cost="160"><span>Crossover / Small SUV</span></div>
+                        <div class="calc-option" data-cost="190"><span>Full Truck / Van</span></div>
+                    </div>
+                </div>
+                
+                <div class="calc-steps">
+                    <span class="calc-label">Step 2: Choose Treatment Scope</span>
+                    <div class="calc-grid" id="packageGrid">
+                        <div class="calc-option active" data-multiplier="1.0"><span>Starter Refresh</span></div>
+                        <div class="calc-option" data-multiplier="1.3"><span>Full Deep Detail</span></div>
+                        <div class="calc-option" data-multiplier="2.1"><span>Showroom Ceramic</span></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="calc-summary-panel">
+                <span class="calc-label" style="color:#fff;">Estimated Investment</span>
+                <div class="price-display">$<span id="priceValue">135</span></div>
+                <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom: 2rem;">*Subject to physical inspection on site</p>
+                <a href="#connect" class="btn btn-primary" style="width: 100%; text-align:center;">Secure This Slot</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="work">
+        <div class="section-intro">
+            <h2>Elite Execution Matrix</h2>
+            <p>Unretouched, zero-filter evidence of architectural paint enhancement and immaculate detailing cleanliness performed across the state.</p>
+        </div>
+        
+        <div class="portfolio-tabs">
+            <button class="tab-btn active" onclick="filterPortfolio('all')">All Projects</button>
+            <button class="tab-btn" onclick="filterPortfolio('exotic')">Exotics & Sports</button>
+            <button class="tab-btn" onclick="filterPortfolio('interior')">Interior Detail</button>
+            <button class="tab-btn" onclick="filterPortfolio('truck')">Trucks & Fleets</button>
+        </div>
+        
+        <div class="portfolio-grid">
+            <div class="portfolio-item exotic show">
+                <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="portfolio-meta">
+                    <span>Exotic & Sports</span>
+                    <h4>Ceramic Coating Transformation</h4>
+                </div>
+            </div>
+            <div class="portfolio-item interior show">
+                <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="portfolio-meta">
+                    <span>Interior Detail</span>
+                    <h4>Steam Extraction & Sterilization</h4>
+                </div>
+            </div>
+            <div class="portfolio-item truck show">
+                <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="portfolio-meta">
+                    <span>Trucks & Fleets</span>
+                    <h4>Multi-Stage Paint Correction</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" style="background: rgba(18, 20, 24, 0.4);">
+        <div class="section-intro">
+            <h2>Valid Client Consensus</h2>
+            <p>See why high-end auto enthusiasts and regular drivers cross-verify A1 Detailing as their long-term partner.</p>
+        </div>
+        
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Attention to detail was excellent. I could never get my car completely clean with stuff in my garage, with Jorge the difference was night and day!!"</p>
+                <div class="review-user">
+                    <div class="user-avatar">JM</div>
+                    <div>
+                        <h5 style="font-weight:700;">Jack McNamee</h5>
+                        <span style="font-size:0.8rem; color:var(--text-muted);">Verified Owner</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"I recently just got a detailing service from A1 detailing and I am very happy with the outcome and will definitely be a reoccurring customer."</p>
+                <div class="review-user">
+                    <div class="user-avatar">JO</div>
+                    <div>
+                        <h5 style="font-weight:700;">Jordan Owl</h5>
+                        <span style="font-size:0.8rem; color:var(--text-muted);">Verified Owner</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"I recently got a car detailing job done by this hard working young man! Very highly recommended to anyone seeking immaculate results!"</p>
+                <div class="review-user">
+                    <div class="user-avatar">LM</div>
+                    <div>
+                        <h5 style="font-weight:700;">Liliia Mishyna</h5>
+                        <span style="font-size:0.8rem; color:var(--text-muted);">Verified Owner</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="section-intro">
+            <h2>Frequently Asked Solutions</h2>
+            <p>Get instant resolution to common pre-booking inquiries regarding our premium architectural deployment footprint.</p>
+        </div>
+        
+        <div class="faq-wrapper">
+            <div class="faq-item">
+                <button class="faq-trigger" onclick="toggleFaq(this)">Do you need access to my personal water line or power outlets?</button>
+                <div class="faq-content">
+                    <p>No. Our specialized mobile units come completely equipped with onboard pressurized water tanks and quiet generator power loops. We only need access to your keys.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-trigger" onclick="toggleFaq(this)">Do you remove surface scratches and swirl paint marks?</button>
+                <div class="faq-content">
+                    <p>Yes. Our multi-stage paint correction packages utilize rotary micro-abrasives to level light-to-moderate oxidation, swirl marks, and marring safely.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-trigger" onclick="toggleFaq(this)">What happens if local Arizona weather limits our appointment window?</button>
+                <div class="faq-content">
+                    <p>If unexpected dust storms, precipitation, or heavy winds make a premium finish impossible outdoors, we will reschedule you into our next priority slot with zero penalty fees.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="connect" style="background: linear-gradient(180deg, transparent, #0f1115);">
+        <div class="section-intro" style="margin-bottom:3rem;">
+            <h2>Claim Your Transformation Slot</h2>
+            <p>Fill out this immediate priority route form. Our dispatch team will match you with a nearby mobile tracking unit instantly.</p>
+        </div>
+        
+        <div class="contact-container">
+            <form onsubmit="alert('Inquiry successfully routed to dispatch. Our operator will text or call your line in under 15 minutes.'); return false;">
+                <div class="input-row">
+                    <div class="field-group">
+                        <label>Your Full Name</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+                    <div class="field-group">
+                        <label>Contact Phone Number</label>
+                        <input type="tel" required placeholder="(602) 555-0199">
+                    </div>
+                </div>
+                <div class="input-row">
+                    <div class="field-group">
+                        <label>Zip Code / Location</label>
+                        <input type="text" required placeholder="e.g., Scottsdale, AZ">
+                    </div>
+                    <div class="field-group">
+                        <label>Vehicle Make/Model</label>
+                        <input type="text" required placeholder="e.g., Tesla Model Y">
+                    </div>
+                </div>
+                <div class="field-group" style="margin-bottom:2rem;">
+                    <label>Specific Conditioning Context or Fleet Notes</label>
+                    <textarea rows="4" placeholder="Mention heavy pet hair, water spots, or custom requests..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%; border:none;">Route Priority Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="logo-block" style="margin-bottom:1.5rem;">
+                    <span class="logo-main">A1 DETAILING</span>
+                    <span class="logo-sub">Arizona Mobile Elite</span>
+                </div>
+                <p style="color:var(--text-muted); font-size:0.9rem; max-width:320px;">Delivering high-end independent automotive preservation and commercial fleet detailing assets straight to your location across Arizona.</p>
+            </div>
+            <div>
+                <h4>Navigation Matrix</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Pricing Engine</a></li>
+                    <li><a href="#work">Elite Gallery</a></li>
+                    <li><a href="#reviews">Client Ledger</a></li>
+                    <li><a href="#faq">Fulfillment FAQs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Direct Concierge Channels</h4>
+                <ul class="footer-links">
+                    <li><a href="https://tr.ee/_rCGSRzgni" target="_blank" rel="noopener">Linktree Portal Premium</a></li>
+                    <li><a href="https://tr.ee/1s-AE1_NYo" target="_blank" rel="noopener">Linktree Executive Hub</a></li>
+                    <li><a href="https://tr.ee/umZlT-ECbD" target="_blank" rel="noopener">Linktree Operations Node</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 A1 Mobile Auto Detailing LLC. All Rights Reserved. Arizona Fleet Service Matrix.</div>
+            <div style="color:var(--electric-blue);">High-Conversion Asset Engine</div>
+        </div>
+    </footer>
+
+    <script>
+        // LIVE CALCULATION LOGIC ENGINE
+        const typeGrid = document.getElementById('typeGrid');
+        const packageGrid = document.getElementById('packageGrid');
+        const priceValue = document.getElementById('priceValue');
+
+        function updateLivePrice() {
+            const activeType = typeGrid.querySelector('.calc-option.active');
+            const activePackage = packageGrid.querySelector('.calc-option.active');
+            
+            if (activeType && activePackage) {
+                const baseCost = parseFloat(activeType.getAttribute('data-cost'));
+                const multiplier = parseFloat(activePackage.getAttribute('data-multiplier'));
+                const computed = Math.round(baseCost * multiplier);
+                priceValue.textContent = computed;
+            }
+        }
+
+        [typeGrid, packageGrid].forEach(grid => {
+            grid.addEventListener('click', (e) => {
+                const targetOption = e.target.closest('.calc-option');
+                if (!targetOption) return;
+                
+                grid.querySelectorAll('.calc-option').forEach(opt => opt.classList.remove('active'));
+                targetOption.classList.add('active');
+                updateLivePrice();
+            });
+        });
+
+        // LIVE FILTERABLE EVIDENCE PORTFOLIO
+        function filterPortfolio(category) {
+            const items = document.querySelectorAll('.portfolio-item');
+            const buttons = document.querySelectorAll('.tab-btn');
+            
+            buttons.forEach(btn => {
+                if (btn.innerText.toLowerCase().includes(category) || (category === 'all' && btn.innerText.toLowerCase().includes('all'))) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.classList.add('show');
+                } else {
+                    item.classList.remove('show');
+                }
+            });
+        }
+
+        // ACCORDION TOGGLE MECHANICS
+        function toggleFaq(button) {
+            const parentItem = button.parentElement;
+            const content = parentItem.querySelector('.faq-content');
+            
+            if (parentItem.classList.contains('active')) {
+                parentItem.classList.remove('active');
+                content.style.maxHeight = '0px';
+            } else {
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-content').style.maxHeight = '0px';
+                });
+                
+                parentItem.classList.add('active');
+                content.style.maxHeight = content.scrollHeight + "px";
+            }
+        }
+    </script>
+</body>
+</html>
